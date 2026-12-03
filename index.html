@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Odontoart Guaratinguetá — Implantes, Carga Imediata &amp; Estética Dental</title>
+  <meta name="description" content="Odontoart Guaratinguetá: referência em implantes dentários, carga imediata em até 24h*, lentes de contato dental, Invisalign, próteses e harmonização facial no Centro." />
+  <meta name="theme-color" content="#7C9C62" />
+  <link rel="icon" type="image/webp" href="assets/logo-odontoart.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"><span class="scroll-progress__bar" id="scrollProgress"></span></div>
+
+  <!-- Header -->
+  <header class="header" id="siteHeader">
+    <div class="header__inner">
+      <a href="#topo" class="brand" aria-label="Odontoart Guaratinguetá — Início">
+        <img src="assets/logo-odontoart.webp" alt="Logo Odontoart Guaratinguetá" class="brand__logo" width="44" height="44" />
+        <div class="brand__text">
+          <span class="brand__name">ODONTO<span class="text-espresso">ART</span></span>
+          <span class="brand__sub">GUARATINGUETÁ · SP</span>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#implantes" class="nav__link">Carga Imediata</a>
+        <a href="#especialidades" class="nav__link">Especialidades</a>
+        <a href="#clinica" class="nav__link">A Clínica</a>
+        <a href="#avaliacoes" class="nav__link">Feedbacks</a>
+        <a href="#contato" class="nav__link">Contato</a>
+      </nav>
+
+      <div class="header__actions">
+        <div class="status-pill" id="liveStatusPill" aria-live="polite">
+          <span class="status-pill__dot" aria-hidden="true"></span>
+          <span id="liveStatusText">ABERTO · CENTRO</span>
+        </div>
+        <a href="#agendar" class="btn btn--primary btn--sm">
+          <span>Agendar Consulta</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+        <button class="burger" id="menuToggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="drawer__panel">
+      <div class="drawer__top">
+        <span class="mono-tag">ODONTOART // GUARATINGUETÁ</span>
+        <button class="drawer__close" id="menuClose" type="button" aria-label="Fechar menu">✕</button>
+      </div>
+      <nav class="drawer__nav" aria-label="Menu móvel">
+        <a href="#implantes" class="drawer__link"><span>01</span> Carga Imediata</a>
+        <a href="#especialidades" class="drawer__link"><span>02</span> Especialidades</a>
+        <a href="#clinica" class="drawer__link"><span>03</span> A Clínica</a>
+        <a href="#avaliacoes" class="drawer__link"><span>04</span> Feedbacks Reais</a>
+        <a href="#contato" class="drawer__link"><span>05</span> Onde Estamos</a>
+      </nav>
+      <div class="drawer__cta">
+        <a href="https://wa.me/5512997888512?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Odontoart%20Guaratinguet%C3%A1%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--full">WhatsApp (12) 99788-8512</a>
+        <a href="tel:+551231339037" class="btn btn--outline btn--full">Telefone (12) 3133-9037</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="topo">
+    <!-- Editorial Hero -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <div class="hero__badges hero-enter">
+            <span class="chip chip--sage">
+              <span class="chip__dot"></span>
+              IMPLANTES &amp; CARGA IMEDIATA 24H*
+            </span>
+            <span class="chip">4,9 ★ GOOGLE · 26 AVALIAÇÕES</span>
+          </div>
+
+          <h1 class="hero__title">
+            <span class="line-wrap"><span class="line-reveal">Seu sorriso</span></span>
+            <span class="line-wrap"><span class="line-reveal delay-1"><em>em boas mãos.</em></span></span>
+          </h1>
+
+          <p class="hero__lead hero-enter delay-2">
+            Referência em implantodontia, carga imediata e estética dental no Centro de Guaratinguetá. Unimos visão multidisciplinar, tecnologia avançada e acolhimento humano para devolver autoestima e função ao seu sorriso.
+          </p>
+
+          <div class="hero__actions hero-enter delay-3">
+            <a href="#agendar" class="btn btn--primary btn--lg">
+              <span>Agendar Avaliação</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <a href="https://wa.me/5512997888512?text=Ol%C3%A1!%20Gostaria%20de%20conversar%20com%20a%20equipe%20da%20Odontoart%20Guaratinguet%C3%A1." target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--lg">
+              <span>WhatsApp (12) 99788-8512</span>
+            </a>
+          </div>
+
+          <div class="hero__metrics hero-enter delay-3">
+            <div class="h-metric">
+              <strong>4,9 ★</strong>
+              <span>Nota no Google Maps</span>
+            </div>
+            <div class="h-metric">
+              <strong>Até 24h*</strong>
+              <span>Protocolo carga imediata</span>
+            </div>
+            <div class="h-metric">
+              <strong>3.675+</strong>
+              <span>Comunidade no Instagram</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual hero-enter delay-1">
+          <div class="hero-frame">
+            <img src="assets/hero-odontoart.webp" alt="Paciente sorrindo com tranquilidade no lounge de mármore da Odontoart Guaratinguetá" class="hero-frame__img" />
+            <div class="hero-frame__caption">
+              <span class="hero-frame__title">Odontoart Guaratinguetá</span>
+              <span>Rua Monsenhor Filippo, 306 · Centro</span>
+            </div>
+          </div>
+
+          <div class="hero-float">
+            <img src="assets/logo-odontoart.webp" alt="" width="44" height="44" />
+            <div>
+              <strong>Equipe multidisciplinar</strong>
+              <span>Implantes, Lentes, Invisalign® &amp; Próteses</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 01: Carga Imediata Spotlight -->
+    <section class="section section--stone" id="implantes">
+      <div class="container">
+        <div class="implant-grid">
+          <div class="implant-media reveal">
+            <img src="assets/implante-macro.webp" alt="Coroa em porcelana e implante de titânio sobre mármore Calacatta" loading="lazy" />
+            <div class="implant-media__badge">
+              <span class="mono-tag">TECNOLOGIA EM TITÂNIO</span>
+              <strong>Raiz artificial estável &amp; estética natural</strong>
+            </div>
+          </div>
+
+          <div class="implant-copy reveal delay-1">
+            <span class="mono-tag">01 // ESPECIALIDADE CARRO-CHEFE</span>
+            <h2 class="section-title">Implantes e Carga<br /><em>Imediata em até 24h*.</em></h2>
+            <p class="section-desc">
+              O implante substitui a raiz do dente ausente com um pino de titânio integrado ao osso alveolar, devolvendo mastigação firme e estética natural — sem desconforto de próteses móveis.
+            </p>
+
+            <div class="protocol-steps" id="protocolSteps">
+              <button type="button" class="step-card is-active" data-step="1">
+                <span class="step-card__num">01</span>
+                <div>
+                  <strong>Avaliação &amp; Planejamento</strong>
+                  <p>Análise clínica e radiográfica detalhada para definir a melhor indicação e verificar viabilidade da carga imediata.</p>
+                </div>
+              </button>
+
+              <button type="button" class="step-card" data-step="2">
+                <span class="step-card__num">02</span>
+                <div>
+                  <strong>Cirurgia Precisa &amp; Enxerto quando necessário</strong>
+                  <p>Instalação segura da raiz de titânio (com opção de enxerto ósseo autógeno ou biomateriais quando há perda óssea).</p>
+                </div>
+              </button>
+
+              <button type="button" class="step-card" data-step="3">
+                <span class="step-card__num">03</span>
+                <div>
+                  <strong>Prótese Fixa &amp; Retorno Rápido</strong>
+                  <p>Em casos elegíveis de carga imediata, a prótese é concluída em até 24 horas*, recuperando fala, mastigação e confiança.</p>
+                </div>
+              </button>
+            </div>
+
+            <div class="implant-footer">
+              <a href="#agendar" class="btn btn--primary" id="implantCta" data-pick="Implantes & Carga Imediata">Avaliar meu caso para Implante</a>
+              <small class="clinical-note">*Prazo de até 24h sujeito à avaliação clínica e condição óssea individual.</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 02: Filterable 8 Specialties -->
+    <section class="section" id="especialidades">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="mono-tag">02 // ODONTOLOGIA MULTIDISCIPLINAR</span>
+          <div class="section-head__grid">
+            <h2 class="section-title">Todas as áreas<br /><em>no mesmo endereço.</em></h2>
+            <div class="filter-bar" role="tablist" aria-label="Filtrar especialidades">
+              <button type="button" class="filter-btn is-active" role="tab" aria-selected="true" data-cat="all">Todas (8)</button>
+              <button type="button" class="filter-btn" role="tab" aria-selected="false" data-cat="reabilitacao">Implantes &amp; Cirurgia</button>
+              <button type="button" class="filter-btn" role="tab" aria-selected="false" data-cat="estetica">Estética &amp; Lentes</button>
+              <button type="button" class="filter-btn" role="tab" aria-selected="false" data-cat="ortodontia">Ortodontia &amp; Geral</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="cards-grid" id="specCards">
+          <article class="spec-card reveal" data-cat="reabilitacao">
+            <div class="spec-card__top">
+              <span class="spec-card__num">01</span>
+              <span class="spec-card__tag">CARRO-CHEFE</span>
+            </div>
+            <h3>Implantes &amp; Carga Imediata</h3>
+            <p>Reposição unitária, múltipla ou protocolo fixo sobre implantes de titânio, reduzindo a sobrecarga nos dentes vizinhos.</p>
+            <a href="#agendar" class="spec-card__link" data-pick="Implantes & Carga Imediata">Agendar avaliação →</a>
+          </article>
+
+          <article class="spec-card reveal delay-1" data-cat="estetica">
+            <div class="spec-card__top">
+              <span class="spec-card__num">02</span>
+              <span class="spec-card__tag">PORCELANA</span>
+            </div>
+            <h3>Lentes de Contato Dental</h3>
+            <p>Laminados ultrafinos de porcelana para desenhar nova arquitetura do sorriso, corrigindo formato, tamanho e cor.</p>
+            <a href="#agendar" class="spec-card__link" data-pick="Lentes de Contato Dental">Agendar avaliação →</a>
+          </article>
+
+          <article class="spec-card reveal delay-2" data-cat="ortodontia">
+            <div class="spec-card__top">
+              <span class="spec-card__num">03</span>
+              <span class="spec-card__tag">INVISALIGN®</span>
+            </div>
+            <h3>Ortodontia &amp; Alinhadores</h3>
+            <p>Alinhadores invisíveis, aparelhos autoligados, estéticos e convencionais para equilibrar oclusão e estética.</p>
+            <a href="#agendar" class="spec-card__link" data-pick="Ortodontia & Invisalign">Agendar avaliação →</a>
+          </article>
+
+          <article class="spec-card reveal" data-cat="reabilitacao">
+            <div class="spec-card__top">
+              <span class="spec-card__num">04</span>
+              <span class="spec-card__tag">REABILITAÇÃO</span>
+            </div>
+            <h3>Próteses &amp; Dentadura Fixa</h3>
+            <p>Reabilitação oral funcional e estética para devolver segurança na mastigação e harmonia ao sorriso.</p>
+            <a href="#agendar" class="spec-card__link" data-pick="Próteses Dentárias">Agendar avaliação →</a>
+          </article>
+
+          <article class="spec-card reveal delay-1" data-cat="estetica">
+            <div class="spec-card__top">
+              <span class="spec-card__num">05</span>
+              <span class="spec-card__tag">OROFACIAL</span>
+            </div>
+            <h3>Harmonização Facial</h3>
+            <p>Procedimentos minimamente invasivos com toxina botulínica, preenchimento labial, sulco nasogeniano e bichectomia.</p>
+            <a href="#agendar" class="spec-card__link" data-pick="Harmonização Facial">Agendar avaliação →</a>
+          </article>
+
+          <article class="spec-card reveal delay-2" data-cat="reabilitacao">
+            <div class="spec-card__top">
+              <span class="spec-card__num">06</span>
+              <span class="spec-card__tag">CIRURGIA</span>
+            </div>
+            <h3>Siso, Enxertos &amp; Plástica Gengival</h3>
+            <p>Extração de terceiros molares (siso), enxerto ósseo e gengivoplastia para contornos gengivais harmônicos.</p>
+            <a href="#agendar" class="spec-card__link" data-pick="Cirurgias & Siso">Agendar avaliação →</a>
+          </article>
+
+          <article class="spec-card reveal" data-cat="estetica">
+            <div class="spec-card__top">
+              <span class="spec-card__num">07</span>
+              <span class="spec-card__tag">ESTÉTICA</span>
+            </div>
+            <h3>Clareamento Dental</h3>
+            <p>Protocolo supervisionado que devolve luminosidade natural aos dentes com controle cuidadoso de sensibilidade.</p>
+            <a href="#agendar" class="spec-card__link" data-pick="Clareamento Dental">Agendar avaliação →</a>
+          </article>
+
+          <article class="spec-card reveal delay-1" data-cat="ortodontia">
+            <div class="spec-card__top">
+              <span class="spec-card__num">08</span>
+              <span class="spec-card__tag">PREVENÇÃO</span>
+            </div>
+            <h3>Clínica Geral &amp; Urgência</h3>
+            <p>Limpeza, remoção de tártaro, restaurações, fluorterapia, selantes e atendimento rápido para urgências.</p>
+            <a href="#agendar" class="spec-card__link" data-pick="Clínica Geral & Urgência">Agendar avaliação →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 03: Clinic Environment -->
+    <section class="section section--stone" id="clinica">
+      <div class="container">
+        <div class="clinic-grid">
+          <div class="clinic-story reveal">
+            <span class="mono-tag">03 // ESTRUTURA E CUIDADO</span>
+            <h2 class="section-title">Atender pessoas,<br /><em>resgatar autoestima.</em></h2>
+            <p class="section-desc">
+              Nossa missão na Odontoart Guaratinguetá vai além de tratar dentes: cuidamos de pessoas em um ambiente sereno, com instalações preparadas para procedimentos complexos e rotina preventiva.
+            </p>
+            <div class="clinic-pillars">
+              <div class="pillar">
+                <strong>Visão multidisciplinar</strong>
+                <span>Especialistas trabalhando juntos no mesmo plano de tratamento.</span>
+              </div>
+              <div class="pillar">
+                <strong>Conforto em cirurgia</strong>
+                <span>Técnicas focadas em pós-operatório tranquilo e atendimento sem pressa.</span>
+              </div>
+              <div class="pillar">
+                <strong>Centro de Guaratinguetá</strong>
+                <span>Fácil acesso na Rua Monsenhor Filippo, 306 — registro CNES 0637742/SP.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="clinic-visuals">
+            <figure class="visual-main reveal delay-1">
+              <img src="assets/clinica-marmore.webp" alt="Recepção arquitetônica em mármore e poltrona verde-sálvia da Odontoart" loading="lazy" />
+              <figcaption>Ambiente pensado para tranquilidade antes mesmo da consulta.</figcaption>
+            </figure>
+            <figure class="visual-portrait reveal delay-2">
+              <img src="assets/lentes-sorriso.webp" alt="Sorriso natural e luminoso tratado com estética dental" loading="lazy" />
+              <figcaption>Naturalidade, função e estética em equilíbrio.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 04: Real Reviews (Espresso Luxury Band) -->
+    <section class="section section--espresso" id="avaliacoes">
+      <div class="container">
+        <div class="section-head section-head--light reveal">
+          <span class="mono-tag">04 // FEEDBACKS VERIFICADOS</span>
+          <div class="section-head__grid">
+            <h2 class="section-title">Nota 4,9 ★<br /><em>por quem já tratou aqui.</em></h2>
+            <p class="section-desc">
+              Depoimentos públicos registrados no Google Maps destacando cirurgia tranquila, atendimento da família inteira e resultados em carga imediata.
+            </p>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal">
+            <div class="review-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <blockquote>
+              “Meus implantes todos foram feitos com o Dr. Rodrigo. Cirurgia tranquila, sem dor. Ótimo atendimento, pra mim o melhor dentista do Vale do Paraíba. Super indico, nota 10.”
+            </blockquote>
+            <footer>
+              <strong>Agda Nascimento</strong>
+              <span>Local Guide · Google Maps</span>
+            </footer>
+          </article>
+
+          <article class="review-card reveal delay-1">
+            <div class="review-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <blockquote>
+              “Ótima experiência… ótimos resultados! Posso falar com propriedade, até porque a família inteira é cliente com muita satisfação. Profissionais muito capacitados e atenciosos.”
+            </blockquote>
+            <footer>
+              <strong>Daniele Sendrete</strong>
+              <span>Avaliação verificada · Google Maps</span>
+            </footer>
+          </article>
+
+          <article class="review-card review-card--sage reveal delay-2">
+            <div class="review-score">4,9<span>★</span></div>
+            <p class="review-meta">Média de <strong>26 avaliações</strong> no Google Maps</p>
+            <p class="review-highlight">
+              “Ótimo atendimento, excelentes dentistas, carga de implante em 24hs, perfeito!!”
+            </p>
+            <a href="https://www.google.com/maps/place/Odontoart/@-22.8169805,-45.1959988,17z" target="_blank" rel="noopener noreferrer" class="btn btn--ivory btn--sm">
+              <span>Ler avaliações no Google Maps</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 05: Scheduler + Location & Hours -->
+    <section class="section" id="agendar">
+      <div class="container">
+        <div class="booking-grid">
+          <div class="scheduler-card reveal">
+            <span class="mono-tag">05 // PRÉ-AGENDAMENTO ONLINE</span>
+            <h2 class="section-title">Fale com a nossa<br /><em>equipe agora.</em></h2>
+            <p class="scheduler-card__sub">
+              Selecione o tratamento e o melhor horário para montarmos sua mensagem direta no WhatsApp da clínica.
+            </p>
+
+            <div class="field">
+              <label for="patientName">Seu nome (opcional)</label>
+              <input id="patientName" type="text" placeholder="Ex.: Carlos Eduardo" autocomplete="name" />
+            </div>
+
+            <div class="field">
+              <span class="field__label">Tratamento de interesse</span>
+              <div class="pill-group" id="specGroup">
+                <button type="button" class="pill-opt is-selected" data-val="Implantes & Carga Imediata">Implantes 24h*</button>
+                <button type="button" class="pill-opt" data-val="Lentes de Contato Dental">Lentes de Contato</button>
+                <button type="button" class="pill-opt" data-val="Ortodontia & Invisalign">Ortodontia / Invisalign</button>
+                <button type="button" class="pill-opt" data-val="Próteses Dentárias">Próteses</button>
+                <button type="button" class="pill-opt" data-val="Harmonização Facial">Harmonização</button>
+                <button type="button" class="pill-opt" data-val="Cirurgias & Siso">Cirurgias / Siso</button>
+                <button type="button" class="pill-opt" data-val="Clareamento Dental">Clareamento</button>
+                <button type="button" class="pill-opt" data-val="Clínica Geral & Urgência">Clínica Geral</button>
+              </div>
+            </div>
+
+            <div class="field">
+              <span class="field__label">Preferência de período</span>
+              <div class="pill-group" id="timeGroup">
+                <button type="button" class="pill-opt is-selected" data-val="Manhã (08h às 12h)">Manhã (08h–12h)</button>
+                <button type="button" class="pill-opt" data-val="Tarde (12h às 18h)">Tarde (12h–18h)</button>
+                <button type="button" class="pill-opt" data-val="Fim de tarde / Estendido">Fim de tarde</button>
+                <button type="button" class="pill-opt" data-val="Sábado manhã (sob consulta)">Sábado manhã</button>
+              </div>
+            </div>
+
+            <div class="wa-preview" id="waPreview"></div>
+
+            <div class="scheduler-card__actions">
+              <a id="waSendBtn" href="https://wa.me/5512997888512" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--full">
+                <span>Enviar pelo WhatsApp (12) 99788-8512</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </a>
+              <a href="tel:+551231339037" class="btn btn--outline btn--full">Ligar no Fixo: (12) 3133-9037</a>
+            </div>
+          </div>
+
+          <div class="info-stack" id="contato">
+            <div class="info-card reveal delay-1">
+              <div class="info-card__head">
+                <span class="mono-tag">HORÁRIOS DE ATENDIMENTO</span>
+                <span class="status-pill" id="hoursStatusBadge">
+                  <span class="status-pill__dot" aria-hidden="true"></span>
+                  <span id="hoursStatusText">CONFERINDO</span>
+                </span>
+              </div>
+              <ul class="hours-list" id="hoursList">
+                <li data-day="1"><span>Segunda-feira</span><span>08:00 — 19:30</span></li>
+                <li data-day="2"><span>Terça-feira</span><span>08:00 — 19:00</span></li>
+                <li data-day="3"><span>Quarta-feira</span><span>08:00 — 19:00</span></li>
+                <li data-day="4"><span>Quinta-feira</span><span>08:00 — 19:00</span></li>
+                <li data-day="5"><span>Sexta-feira</span><span>08:00 — 19:00</span></li>
+                <li data-day="6"><span>Sábado</span><span>08:30 — 13:00</span></li>
+                <li data-day="0" class="is-closed"><span>Domingo</span><span>Fechado</span></li>
+              </ul>
+              <p class="hours-note">Horários de referência do site oficial; confirme atendimento aos sábados e horários estendidos pelo WhatsApp.</p>
+            </div>
+
+            <div class="map-card reveal delay-2">
+              <div class="map-card__embed">
+                <iframe
+                  title="Mapa da Odontoart Guaratinguetá"
+                  src="https://maps.google.com/maps?q=Rua+Monsenhor+Filippo,+306+-+Centro,+Guaratingueta+-+SP&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+              </div>
+              <div class="map-card__body">
+                <h3>Rua Monsenhor Filippo, 306</h3>
+                <p>Centro · Guaratinguetá - SP · CEP 12501-410 · Plus Code 5RM3+6J</p>
+                <div class="contact-links">
+                  <a href="mailto:atendimento@odontoartguaratingueta.com.br">atendimento@odontoartguaratingueta.com.br</a>
+                  <a href="https://www.instagram.com/odontoartguaratingueta/" target="_blank" rel="noopener noreferrer">@odontoartguaratingueta</a>
+                </div>
+                <div class="map-card__btns">
+                  <a href="https://www.google.com/maps/place/Odontoart/@-22.8169805,-45.1959988,17z" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">Abrir no Google Maps ↗</a>
+                  <button type="button" class="btn btn--outline btn--sm" id="copyAddrBtn">Copiar Endereço</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <img src="assets/logo-odontoart.webp" alt="Odontoart Guaratinguetá" width="52" height="52" />
+          <div>
+            <strong>Odontoart Guaratinguetá</strong>
+            <span>Implantes Dentários, Carga Imediata &amp; Odontologia Multidisciplinar · CNES 0637742/SP</span>
+          </div>
+        </div>
+        <div class="footer__links">
+          <a href="#implantes">Carga Imediata</a>
+          <a href="#especialidades">Especialidades</a>
+          <a href="#clinica">A Clínica</a>
+          <a href="#avaliacoes">Feedbacks</a>
+          <a href="https://www.instagram.com/odontoartguaratingueta/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>Rua Monsenhor Filippo, 306 · Centro, Guaratinguetá - SP · (12) 3133-9037 / (12) 99788-8512</span>
+        <button type="button" class="back-top" id="backTopBtn" aria-label="Voltar ao topo">TOPO ↑</button>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
